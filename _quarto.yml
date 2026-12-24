@@ -18,6 +18,7 @@ website:
     right:
       - text: Posts
         href: index.qmd
+      - projects.qmd
       - about.qmd
       - thanks.qmd
       - icon: github
