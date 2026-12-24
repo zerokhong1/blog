@@ -1,35 +1,13 @@
 ---
 title: "Projects"
-description: "Code I have written while learning Gaussian splatting and state estimation."
+description: "Code I have written while learning Gaussian splatting."
 toc: false
 ---
 
-## 4D Gaussian splatting
-
-### gs4d_viewer
+## gs4d_viewer
 
 A browser viewer for the outputs of 4D Gaussian Splatting methods. It converts the trained result of each method into one format, Gaussians at a set of keyframes, and plays it with a time slider. You can compare two results side by side without installing either method's own environment.
 
 ![The viewer's synthetic toy scene: one moment in time (left), and the same scene with motion trails (right).](assets/gs4d-viewer.png){fig-alt="Two renders of a yellow, a blue and a red ball above a checkered disc. In the right one, coloured streaks show how the blue and red balls move over time."}
 
 Python · MIT licence · [Code](https://github.com/zerokhong1/gs4d_viewer) · [Method and validation](https://github.com/zerokhong1/gs4d_viewer/blob/main/docs/METHOD.md)
-
-## LiDAR-inertial odometry
-
-### limoncello_cpp
-
-A header-only C++17 implementation of an iterated error-state Kalman filter on the Special Galilean group SGal(3), following the [LIMOncello](https://github.com/CPerezRuiz335/LIMOncello) paper. It runs on a simulated trajectory, not on real sensor data.
-
-C++ · [Code](https://github.com/zerokhong1/limoncello_cpp)
-
-### slam-viz
-
-Interactive pages on the ideas behind LiDAR-inertial odometry: SGal(3) compared with SO(3) × ℝ⁶, and the octree and k-d tree structures that store the map. Some of the text is in Vietnamese.
-
-JavaScript, React · [Open the pages](https://zerokhong1.github.io/slam-viz/) · [Code](https://github.com/zerokhong1/slam-viz)
-
-### lidar-odometry-comparison
-
-Configurations and scripts for running published LiDAR odometry systems (GenZ-LIO, RESPLE, FAST-LIO2, LIMOncello and Traj-LO) on sequences from R-Campus, KITTI and NTU VIRAL. Not every system runs on every dataset.
-
-C++, ROS 2 · [Code](https://github.com/zerokhong1/lidar-odometry-comparison)
