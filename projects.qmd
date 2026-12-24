@@ -1,0 +1,13 @@
+---
+title: "Projects"
+description: "Code I have written while learning Gaussian splatting."
+toc: false
+---
+
+## gs4d_viewer
+
+A browser viewer for the outputs of 4D Gaussian Splatting methods. It converts the trained result of each method into one format, Gaussians at a set of keyframes, and plays it with a time slider. You can compare two results side by side without installing either method's own environment.
+
+![The viewer's synthetic toy scene: one moment in time (left), and the same scene with motion trails (right).](assets/gs4d-viewer.png){fig-alt="Two renders of a yellow, a blue and a red ball above a checkered disc. In the right one, coloured streaks show how the blue and red balls move over time."}
+
+Python · MIT licence · [Code](https://github.com/zerokhong1/gs4d_viewer) · [Method and validation](https://github.com/zerokhong1/gs4d_viewer/blob/main/docs/METHOD.md)
